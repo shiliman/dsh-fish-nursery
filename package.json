@@ -1,0 +1,44 @@
+{
+  "name": "dsh-fish-nursery",
+  "version": "0.1.0",
+  "description": "培养哦鲸鲸：从出厂状态开始养一条独立的小肥鱼——自己的库、自己的记忆、自己的成长，不共享主库的技能与记忆",
+  "main": "lib/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pet",
+    "memory",
+    "tamagotchi"
+  ],
+  "author": "dsh-fish-nursery contributors",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "license": "MIT"
+}
